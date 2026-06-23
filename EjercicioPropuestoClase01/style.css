@@ -1,0 +1,96 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('https://fonts.gstatic.com/s/lato/v24/S6uyw4BMUTPHjxAwXw.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Lato';
+    src: url('https://fonts.gstatic.com/s/lato/v24/S6u9w4BMUTPHh6UvwsJ27Q.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif; 
+    background-color: #f0f4f8;
+    color: #334155;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.contenedor {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 700; 
+    text-align: justify;
+    color: #1e293b;
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+p {
+    font-weight: 400; 
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.boton-prueba {
+    font-family: 'Lato', sans-serif; 
+    background-color: #000000;
+    color: white;
+    border: none;
+    padding: 18px 140px;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 25px;
+    transition: all .5s;
+}
+
+.boton-prueba:hover{
+    background-color: #333;
+}
+
+.boton-prueba:active{
+    transform: scale(0.95);
+}
+
+.stats-box {
+    background-color: #f3f4f6;
+    border-radius: 8px;
+    border-left: 6px solid #0ac9d0;
+    padding: 15px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.stats-value {
+    color: #0000ff;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.stats-label {
+    margin-top: 10px;
+    color: #6b7280;
+    font-size: 15px;
+}
+

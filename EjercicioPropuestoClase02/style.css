@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar-horizontal {
+    background-color: #0e5713;        
+    display: block;
+    margin: 0 auto;
+    font-family: sans-serif;
+    width: fit-content;
+}
+
+.navbar-horizontal ul {
+    list-style: none;
+    display: flex;           
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-horizontal ul li a {
+    display: block; 
+    padding: 20px 25px;
+    color: #ffffff;            
+    text-decoration: none;     
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    transition: all .5s;
+}
+
+.navbar-horizontal ul li a:hover {
+    background-color: #65d51a;
+    color: black; 
+}
+
+.navbar-horizontal ul li a:active{
+    transform: scale(0.95);
+}
